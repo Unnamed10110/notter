@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notter</title>
+  <link rel="icon" href="data:," />
+  <script type="module" src="/src/note/main.ts"></script>
+</head>
+<body>
+  <div id="app">
+    <header id="bar" data-tauri-drag-region>
+      <button id="b-new" class="ib" title="New note (Ctrl+N)"></button>
+      <div class="spacer" data-tauri-drag-region></div>
+      <button id="b-pin" class="ib" title="Keep on top"></button>
+      <button id="b-color" class="ib" title="Color"></button>
+      <button id="b-menu" class="ib" title="More"></button>
+      <button id="b-hide" class="ib" title="Hide (Ctrl+W)"></button>
+    </header>
+    <main id="editor"></main>
+    <div id="bubble" class="bubble" hidden></div>
+    <div id="pop" class="pop" hidden></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  
+  "identifier": "default",
+  "description": "Permissions for note and manager windows",
+  "windows": ["note-*", "manager"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-start-dragging"
+  ]
+}

@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Build output
+/dist/
+/dist-web/
+/src-tauri/target/
+/src-tauri/gen/
+*.exe
+*.msi
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Editors / IDEs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Tooling scratch
+.playwright-mcp/
+.claude/
+graphify-out/
+*.tsbuildinfo
+
+# NOTE: package-lock.json and src-tauri/Cargo.lock are intentionally committed
+# (reproducible builds for an application).
